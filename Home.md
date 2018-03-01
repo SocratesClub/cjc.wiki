@@ -31,8 +31,25 @@
     - 构建评论网络
         - 对评论网络进行描述和分析
 
-- 可选加分项目：自己抓取其他数据或者使用二手数据进行相应的数据分析。
+# 个人可选加分项目
 
+自己抓取其他数据或者使用二手数据进行相应的数据分析。
+
+比如：
+
+> 分析《权力的游戏》中的核心人物及其演变
+
+**A Network analysis of Game of Thrones**: Analyze the network of characters in Game of Thrones and how it changes over the course of the books. https://www.datacamp.com/projects/76
+
+* Winter is Coming. Let's load the dataset ASAP
+* Time for some Network of Thrones
+* Populate the network with the DataFrame
+* Finding the most important character in Game of Thrones
+* Evolution of importance of characters over the books
+* What's up with Stannis Baratheon?
+* What does the Google PageRank algorithm tell us about Game of Thrones?
+* Correlation between different measures
+* Conclusion
 
 # 第八次作业
 

@@ -37,7 +37,9 @@
 
 > 分析《权力的游戏》中的核心人物及其演变
 
-**A Network analysis of Game of Thrones**: Analyze the network of characters in Game of Thrones and how it changes over the course of the books. https://www.datacamp.com/projects/76 [Data](https://github.com/computational-class/asoiaf)
+**A Network analysis of Game of Thrones**: Analyze the network of characters in Game of Thrones and how it changes over the course of the books. https://www.datacamp.com/projects/76 
+
+Get the [Data](https://github.com/computational-class/asoiaf)
 
 * Winter is Coming. Let's load the dataset ASAP
 * Time for some Network of Thrones

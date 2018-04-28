@@ -89,8 +89,7 @@ Get the [Data](https://github.com/computational-class/asoiaf)
 
 # 第二次作业
 - 运行notebook
-    - 抓取政府工作报告
-    - 清洗tweets数据
+    - 从ows_raw.txt数据中采用lazy method提取转发人、被转发人和频数。
 - 附件上传到issue里，提交方式：
     - 苹果用户download as html，压缩为zip文件提交
     - windows用户download as markdown，压缩为zip提交

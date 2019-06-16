@@ -33,23 +33,11 @@
 
 ## 个人可选加分项目 (Final Group Project For Individuals）
 
-自己抓取其他数据或者使用二手数据进行相应的数据分析。比如：
+- 房价预测 https://www.kaggle.com/c/house-prices-advanced-regression-techniques/
+- 预测银行用户是否参与定期存款 http://www.dcjingsai.com/common/cmpt/ANZ%20Chengdu%20Data%20Science%20Competition_%E7%AB%9E%E8%B5%9B%E4%BF%A1%E6%81%AF.html?lang=en_US
+- 游戏玩家的付费预测 http://www.dcjingsai.com/common/cmpt/%E6%B8%B8%E6%88%8F%E7%8E%A9%E5%AE%B6%E4%BB%98%E8%B4%B9%E9%87%91%E9%A2%9D%E9%A2%84%E6%B5%8B%E5%A4%A7%E8%B5%9B_%E7%AB%9E%E8%B5%9B%E4%BF%A1%E6%81%AF.html
+- 预测假新闻 https://www.kaggle.com/c/fake-news
 
-> 分析《权力的游戏》中的核心人物及其演变
-
-**A Network analysis of Game of Thrones**: Analyze the network of characters in Game of Thrones and how it changes over the course of the books. https://www.datacamp.com/projects/76 
-
-Get the [Data](https://github.com/computational-class/asoiaf)
-
-* Winter is Coming. Let's load the dataset ASAP
-* Time for some Network of Thrones
-* Populate the network with the DataFrame
-* Finding the most important character in Game of Thrones
-* Evolution of importance of characters over the books
-* What's up with Stannis Baratheon?
-* What does the Google PageRank algorithm tell us about Game of Thrones?
-* Correlation between different measures
-* Conclusion
 
 # 第八次作业
 
